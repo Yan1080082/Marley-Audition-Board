@@ -15,7 +15,7 @@
     "audition_date_parsed": "2026-12-14",
     "is_unpaid": false,
     "first_seen": "2026-12-01",
-    "is_new": true,
+    "is_new": false,
     "match_score": 29,
     "match_tier": "Worth a Look",
     "match_reasons": [
@@ -40,7 +40,7 @@
     "audition_date_parsed": "2026-12-14",
     "is_unpaid": false,
     "first_seen": "2026-12-01",
-    "is_new": true,
+    "is_new": false,
     "match_score": 29,
     "match_tier": "Worth a Look",
     "match_reasons": [
@@ -78,54 +78,6 @@
       "ballet listed",
       "tap listed",
       "partnering listed"
-    ]
-  },
-  {
-    "source": "Playbill",
-    "title": "Performer Paid Who's Got Me? - NYC ECC Dancers (All Genders) York Theatre Company New York, NY 11/19/2026",
-    "url": "https://playbill.com/job/whos-got-me-nyc-ecc-dancers-all-genders/18a2c469-0e5b-49c9-9d23-63812ab4ed2c",
-    "location": "York Theatre Company New York, NY",
-    "description_excerpt": "Notice: Audition Call Type: ECC AUDITION DATE Thursday, December 3, 2026 11:30 AM (E) CONTRACT Off Broadway $781 weekly minimum (level 4 development) SEEKING Equity chorus dancers for roles in WHO'S GOT ME? (see breakdown).",
-    "gender_sought": "not specified",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$781 weekly",
-    "audition_date": "December 3, 2026",
-    "audition_date_parsed": "2026-12-03",
-    "is_unpaid": false,
-    "first_seen": "2026-11-19",
-    "is_new": false,
-    "match_score": 21,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "local to home base",
-      "tap listed"
-    ]
-  },
-  {
-    "source": "Playbill",
-    "title": "Performer Paid Who's Got Me? - NYC ECC Singers (All Genders) (12.03.26) York Theatre Company New York, NY 11/19/2026",
-    "url": "https://playbill.com/job/whos-got-me-nyc-ecc-singers-all-genders-12-03-26/3e5908bc-345c-4ded-b334-a1fe8909018d",
-    "location": "York Theatre Company New York, NY",
-    "description_excerpt": "Notice: Audition Call Type: ECC AUDITION DATE Thursday, December 3, 2026 9:30 AM (E) CONTRACT Off Broadway $781 weekly minimum (level 4 development) SEEKING Equity chorus singers for roles in WHO'S GOT ME? (see breakdown).",
-    "gender_sought": "not specified",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$781 weekly",
-    "audition_date": "December 3, 2026",
-    "audition_date_parsed": "2026-12-03",
-    "is_unpaid": false,
-    "first_seen": "2026-11-19",
-    "is_new": false,
-    "match_score": 21,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "local to home base",
-      "tap listed"
     ]
   },
   {
@@ -201,25 +153,48 @@
   },
   {
     "source": "Playbill",
-    "title": "Performer Paid Paramount Theatre 2027-28 Season - Chicago ECC Singers (Morning & Afternoon - All genders) (12.03.26) Aurora Civic Center Authority Aurora, IL 11/18/2026",
-    "url": "https://playbill.com/job/paramount-theatre-2027-28-season-chicago-ecc-singers-morning-afternoon-all-genders-12-03-26/8d865861-31ed-4474-80a1-b4741a124efe",
-    "location": "Aurora Civic Center Authority Aurora, IL",
-    "description_excerpt": "Notice: Audition Call Type: ECC AUDITION DATE Thursday, December 3, 2026 9:00 AM (C) AND 2:00 PM (C) Lunch 1:00 PM -2:00 PM CONTRACT Special Agreement $1054.72 weekly minimum SEEKING Equity chorus singers for Paramount Theatre's 2027-28 Season (See breakdown). The Aurora Civic Center Authority (parent company to Paramount Theatre) is proud to be an equal opportunity employer. All applications will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, familial status, sexual orientation, national origin, ability, age, or veteran sta",
-    "gender_sought": "all genders",
+    "title": "Performer Paid La Jolla Playhouse 2027-28 Season - La Jolla, CA ECC Singers (Female and Male Characters) (12.18.26) La Jolla Playhouse | La Jolla, CA La Jolla, CA 12/02/2026",
+    "url": "https://playbill.com/job/la-jolla-playhouse-2027-28-season-la-jolla-ca-ecc-singers-female-and-male-characters-12-18-26/ae8e89e3-0743-4457-8243-ade928dcb7cd",
+    "location": "La Jolla Playhouse | La Jolla, CA La Jolla, CA",
+    "description_excerpt": "Notice: Audition Call Type: ECC AUDITION DATE FEMALE Friday, December 18, 2026 9:00 AM (P) And AUDITION DATE MALE Friday, December 18, 2026 11:00 AM (P) Lunch 1:00 PM - 2:00 PM APPOINTMENTS To schedule an audition appointment please email: [email protected] . CONTRACT LORT Non-Rep $1320 weekly minimum (LORT B+) SEEKING Equity chorus singers (Male characters) in SILVER LININGS PLAYBOOK. Actors of all ages, disabilities, and ethnicities are encouraged to audition. DANCER 1 (Any Ethnicity, Female-Presenting, 20s-40s) The dancers are two ballroom dancers who both perform various couples in the com",
+    "gender_sought": "not specified",
     "age_range": "not specified",
     "height_range": "not specified",
     "height_range_inches": null,
     "union": "Equity (AEA)",
-    "salary": "$1054.72 weekly",
-    "audition_date": "December 3, 2026",
-    "audition_date_parsed": "2026-12-03",
+    "salary": "$1320 weekly",
+    "audition_date": "December 18, 2026",
+    "audition_date_parsed": "2026-12-18",
     "is_unpaid": false,
-    "first_seen": "2026-11-18",
-    "is_new": false,
-    "match_score": 8,
+    "first_seen": "2026-12-03",
+    "is_new": true,
+    "match_score": 6,
     "match_tier": "Long Shot",
     "match_reasons": [
-      "singing valued"
+      "ballroom listed"
+    ]
+  },
+  {
+    "source": "Playbill",
+    "title": "Performer Paid La Jolla Playhouse 2027-28 Season - La Jolla CA ECC Dancers (All genders) (12.18.26) La Jolla Playhouse | La Jolla, CA La Jolla, CA 12/02/2026",
+    "url": "https://playbill.com/job/la-jolla-playhouse-2027-28-season-la-jolla-ca-ecc-dancers-all-genders-12-18-26/0dfd6dec-c4f5-41b1-8781-33699caa3490",
+    "location": "La Jolla Playhouse | La Jolla, CA La Jolla, CA",
+    "description_excerpt": "Notice: Audition Call Type: ECC AUDITION DATE Friday, December 18, 2026 2:00 PM (P) APPOINTMENTS To schedule an audition appointment please email: [email protected] . CONTRACT LORT Non-Rep $1320 weekly minimum (LORT B+) SEEKING Equity chorus singers (Male characters) in SILVER LININGS PLAYBOOK. Actors of all ages, disabilities, and ethnicities are encouraged to audition. DANCER 1 (Any Ethnicity, Female-Presenting, 20s-40s) The dancers are two ballroom dancers who both perform various couples in the competition but also represent Pat\u2019s different states of being and different people in Pat\u2019s pas",
+    "gender_sought": "not specified",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$1320 weekly",
+    "audition_date": "December 18, 2026",
+    "audition_date_parsed": "2026-12-18",
+    "is_unpaid": false,
+    "first_seen": "2026-12-03",
+    "is_new": true,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "ballroom listed"
     ]
   },
   {
@@ -330,7 +305,7 @@
     "audition_date_parsed": "2026-12-11",
     "is_unpaid": false,
     "first_seen": "2026-12-01",
-    "is_new": true,
+    "is_new": false,
     "match_score": 6,
     "match_tier": "Long Shot",
     "match_reasons": [
@@ -362,6 +337,27 @@
   },
   {
     "source": "Playbill",
+    "title": "Performer Paid Call for Actors/Dancers for NYE performance Littlejohn Lodge Catskill, NY US 12/04/2026",
+    "url": "https://playbill.com/job/call-for-actors-dancers-for-nye-performance/c334d250-6547-44ed-ae83-52f1b3f29aa0",
+    "location": "Littlejohn Lodge Catskill, NY US",
+    "description_excerpt": "Ritual of the Crossroads - New Year's Eve Seeking FOUR intriguing souls to serve as silent nursemaids in an immersive, witchy game set deep in the mysterious Louisiana Bayou. Throughout the evening, you will be entrusted with various tasks to help bring the ritual to life. The experience will also include a brief, group choreographed performance. A flair for VOGUING? Amazing! Dance experience is a plus, but enthusiasm and a willingness to participate are what matter most. ALL GENDERS WELCOME Your Compensation (7:30pm to midnight) $100, plus room and board for the evening, if needed. Come be pa",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Non-Union",
+    "salary": "$100,",
+    "audition_date": "see listing",
+    "audition_date_parsed": null,
+    "is_unpaid": false,
+    "first_seen": "2026-12-04",
+    "is_new": true,
+    "match_score": 0,
+    "match_tier": "Long Shot",
+    "match_reasons": []
+  },
+  {
+    "source": "Playbill",
     "title": "Performer Paid Life on Mars - NYC ECC Dancers (Morning & Afternoon - All genders) (12.11.26) American Repertory Theater Company Cambridge, MA 11/30/2026",
     "url": "https://playbill.com/job/life-on-mars-nyc-ecc-dancers-morning-afternoon-all-genders-12-11-26/46121cc9-2cbb-4781-a295-7aae634272b8",
     "location": "American Repertory Theater Company Cambridge, MA",
@@ -376,7 +372,7 @@
     "audition_date_parsed": "2026-12-11",
     "is_unpaid": false,
     "first_seen": "2026-12-01",
-    "is_new": true,
+    "is_new": false,
     "match_score": 0,
     "match_tier": "Long Shot",
     "match_reasons": []
@@ -555,7 +551,7 @@
     "audition_date_parsed": "2026-11-29",
     "is_unpaid": false,
     "first_seen": "2026-12-01",
-    "is_new": true,
+    "is_new": false,
     "match_score": 12,
     "match_tier": "Worth a Look",
     "match_reasons": [
@@ -603,7 +599,7 @@
     "audition_date_parsed": "2026-11-30",
     "is_unpaid": false,
     "first_seen": "2026-12-01",
-    "is_new": true,
+    "is_new": false,
     "match_score": 8,
     "match_tier": "Long Shot",
     "match_reasons": [
@@ -612,25 +608,25 @@
   },
   {
     "source": "Dance/NYC",
-    "title": "Open Call: Paid Opportunity for Tap Dancers for Emerging Choreographer Series 2027!",
-    "url": "https://www.dance.nyc/for-artists/listings/2026/11/Open-Call-Paid-Opportunity-for-Tap-Dancers-for-Emerging-Choreographer-Series-2027-/",
-    "location": ": Queens, NY Compensation: $18/hr for rehearsals + $300 stipend for tech, dress,",
-    "description_excerpt": "Open Call: Paid Opportunity for Tap Dancers for Emerging Choreographer Series 2027! | Dance/NYC Skip to page content Log In MENU About Mission JEI Strategic Plan People Team Board Committees Junior Committee Funders Volunteers Contact Job Opportunities Partner Sites Library for the Performing Arts CultureAID The Bessies Our Work Overview Events Videos Photos Symposium Research Advocacy Advocacy Resources NYC Dance Field-Wide Calls Regranting Dance Advancement Fund 2026-2028 Program Past Funds DWR Fund Rehearsal Space Subsidy 2025-2026 Grantees Past Programs DWR About Advisory Group Network DWR",
-    "gender_sought": "not specified",
+    "title": "Auditions for New Members|Reaction Dance Company NYC",
+    "url": "https://www.dance.nyc/for-artists/listings/2026/12/Auditions-for-New-MembersReaction-Dance-Company-NYC/",
+    "location": "see listing",
+    "description_excerpt": "Auditions for New Members|Reaction Dance Company NYC | Dance/NYC Skip to page content Log In MENU About Mission JEI Strategic Plan People Team Board Committees Junior Committee Funders Volunteers Contact Job Opportunities Partner Sites Library for the Performing Arts CultureAID The Bessies Our Work Overview Events Videos Photos Symposium Research Advocacy Advocacy Resources NYC Dance Field-Wide Calls Regranting Dance Advancement Fund 2026-2028 Program Past Funds DWR Fund Rehearsal Space Subsidy 2025-2026 Grantees Past Programs DWR About Advisory Group Network DWR Fund DWR Hub Dance Industry Ce",
+    "gender_sought": "all genders",
     "age_range": "not specified",
     "height_range": "not specified",
     "height_range_inches": null,
     "union": "Not stated",
-    "salary": "$18",
-    "audition_date": "November 23, 2026",
-    "audition_date_parsed": "2026-11-23",
+    "salary": "$100-$150",
+    "audition_date": "December 3, 2026",
+    "audition_date_parsed": "2026-12-03",
     "is_unpaid": false,
-    "first_seen": "2026-11-23",
-    "is_new": false,
+    "first_seen": "2026-12-04",
+    "is_new": true,
     "match_score": 6,
     "match_tier": "Long Shot",
     "match_reasons": [
-      "tap listed"
+      "hip hop listed"
     ]
   },
   {
@@ -790,56 +786,6 @@
   },
   {
     "source": "BroadwayWorld",
-    "title": "RENT \u2014 Ensemble Dancers | Raleigh, NC",
-    "url": "https://www.broadwayworld.com/equity-audition/RENT-Theatre-Raleigh-2026-52766",
-    "location": "see listing",
-    "description_excerpt": "RENT \u2014 Ensemble Dancers | Raleigh, NC | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadway + NYC Bro",
-    "gender_sought": "all genders",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$911 weekly",
-    "audition_date": "December 15, 2026",
-    "audition_date_parsed": "2026-12-15",
-    "is_unpaid": false,
-    "first_seen": "2026-11-14",
-    "is_new": false,
-    "match_score": 18,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "musical theater listed",
-      "jazz listed",
-      "tap listed"
-    ]
-  },
-  {
-    "source": "BroadwayWorld",
-    "title": "RENT \u2014 Ensemble Dancers | Raleigh, NC",
-    "url": "https://www.broadwayworld.com/equity-audition/RENT-Theatre-Raleigh-2026-52765",
-    "location": "see listing",
-    "description_excerpt": "RENT \u2014 Ensemble Dancers | Raleigh, NC | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadway + NYC Bro",
-    "gender_sought": "all genders",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$911 weekly",
-    "audition_date": "December 15, 2026",
-    "audition_date_parsed": "2026-12-15",
-    "is_unpaid": false,
-    "first_seen": "2026-11-14",
-    "is_new": false,
-    "match_score": 18,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "musical theater listed",
-      "jazz listed",
-      "tap listed"
-    ]
-  },
-  {
-    "source": "BroadwayWorld",
     "title": "HAIRSPRAY \u2014 Ensemble Dancers | Fullerton, CA",
     "url": "https://www.broadwayworld.com/equity-audition/HAIRSPRAY-Actors-Theater-SeriesInc--2026-52918",
     "location": "see listing",
@@ -936,82 +882,10 @@
   },
   {
     "source": "BroadwayWorld",
-    "title": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY",
-    "url": "https://www.broadwayworld.com/equity-audition/Confluence-Theater-of-Pittsburgh-2027-Season-Confluence-Theater-of-Pittsburgh-2026-52894",
+    "title": "RENT \u2014 Ensemble Dancers | Raleigh, NC",
+    "url": "https://www.broadwayworld.com/equity-audition/RENT-Theatre-Raleigh-2026-52766",
     "location": "see listing",
-    "description_excerpt": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS",
-    "gender_sought": "all genders",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$1213 weekly",
-    "audition_date": "December 11, 2026",
-    "audition_date_parsed": "2026-12-11",
-    "is_unpaid": false,
-    "first_seen": "2026-11-25",
-    "is_new": false,
-    "match_score": 12,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "musical theater listed",
-      "tap listed"
-    ]
-  },
-  {
-    "source": "BroadwayWorld",
-    "title": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY",
-    "url": "https://www.broadwayworld.com/equity-audition/Confluence-Theater-of-Pittsburgh-2027-Season-Confluence-Theater-of-Pittsburgh-2026-52893",
-    "location": "see listing",
-    "description_excerpt": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS",
-    "gender_sought": "all genders",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$1213 weekly",
-    "audition_date": "December 11, 2026",
-    "audition_date_parsed": "2026-12-11",
-    "is_unpaid": false,
-    "first_seen": "2026-11-25",
-    "is_new": false,
-    "match_score": 12,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "musical theater listed",
-      "tap listed"
-    ]
-  },
-  {
-    "source": "BroadwayWorld",
-    "title": "WHO'S GOT ME? \u2014 Ensemble Dancers | New York, NY",
-    "url": "https://www.broadwayworld.com/equity-audition/WHO-S-GOT-ME--York-Theatre-Company-2026-52837",
-    "location": "see listing",
-    "description_excerpt": "WHO'S GOT ME? \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadway",
-    "gender_sought": "all genders",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$781 weekly",
-    "audition_date": "December 3, 2026",
-    "audition_date_parsed": "2026-12-03",
-    "is_unpaid": false,
-    "first_seen": "2026-11-19",
-    "is_new": false,
-    "match_score": 12,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "musical theater listed",
-      "tap listed"
-    ]
-  },
-  {
-    "source": "BroadwayWorld",
-    "title": "RENT \u2014 Ensemble Singers | Raleigh, NC",
-    "url": "https://www.broadwayworld.com/equity-audition/RENT-Theatre-Raleigh-2026-52767",
-    "location": "see listing",
-    "description_excerpt": "RENT \u2014 Ensemble Singers | Raleigh, NC | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadway + NYC Bro",
+    "description_excerpt": "RENT \u2014 Ensemble Dancers | Raleigh, NC | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadway + NYC Bro",
     "gender_sought": "all genders",
     "age_range": "not specified",
     "height_range": "not specified",
@@ -1026,80 +900,55 @@
     "match_score": 12,
     "match_tier": "Worth a Look",
     "match_reasons": [
-      "musical theater listed",
+      "jazz listed",
       "tap listed"
     ]
   },
   {
     "source": "BroadwayWorld",
-    "title": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY",
-    "url": "https://www.broadwayworld.com/equity-audition/HEATHERS--Tour--Veronica-on-Tour-LLC-2026-52733",
+    "title": "RENT \u2014 Ensemble Dancers | Raleigh, NC",
+    "url": "https://www.broadwayworld.com/equity-audition/RENT-Theatre-Raleigh-2026-52765",
     "location": "see listing",
-    "description_excerpt": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadw",
+    "description_excerpt": "RENT \u2014 Ensemble Dancers | Raleigh, NC | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadway + NYC Bro",
     "gender_sought": "all genders",
     "age_range": "not specified",
     "height_range": "not specified",
     "height_range_inches": null,
     "union": "Equity (AEA)",
-    "salary": "$919 weekly",
-    "audition_date": "December 10, 2026",
-    "audition_date_parsed": "2026-12-10",
+    "salary": "$911 weekly",
+    "audition_date": "December 15, 2026",
+    "audition_date_parsed": "2026-12-15",
     "is_unpaid": false,
-    "first_seen": "2026-11-10",
+    "first_seen": "2026-11-14",
     "is_new": false,
     "match_score": 12,
     "match_tier": "Worth a Look",
     "match_reasons": [
-      "musical theater listed",
+      "jazz listed",
       "tap listed"
     ]
   },
   {
     "source": "BroadwayWorld",
-    "title": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY",
-    "url": "https://www.broadwayworld.com/equity-audition/HEATHERS--Tour--Veronica-on-Tour-LLC-2026-52734",
+    "title": "SILVER LININGS PLAYBOOK \u2014 Ensemble Dancers | La Jolla, CA",
+    "url": "https://www.broadwayworld.com/equity-audition/SILVER-LININGS-PLAYBOOK-La-Jolla-Playhouse-2026-52953",
     "location": "see listing",
-    "description_excerpt": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadw",
+    "description_excerpt": "SILVER LININGS PLAYBOOK \u2014 Ensemble Dancers | La Jolla, CA | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGION",
     "gender_sought": "all genders",
     "age_range": "not specified",
     "height_range": "not specified",
     "height_range_inches": null,
     "union": "Equity (AEA)",
-    "salary": "$919 weekly",
-    "audition_date": "December 10, 2026",
-    "audition_date_parsed": "2026-12-10",
+    "salary": "$1320 weekly",
+    "audition_date": "December 18, 2026",
+    "audition_date_parsed": "2026-12-18",
     "is_unpaid": false,
-    "first_seen": "2026-11-10",
-    "is_new": false,
-    "match_score": 12,
-    "match_tier": "Worth a Look",
+    "first_seen": "2026-12-03",
+    "is_new": true,
+    "match_score": 6,
+    "match_tier": "Long Shot",
     "match_reasons": [
-      "musical theater listed",
-      "tap listed"
-    ]
-  },
-  {
-    "source": "BroadwayWorld",
-    "title": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY",
-    "url": "https://www.broadwayworld.com/equity-audition/HEATHERS--Tour--Veronica-on-Tour-LLC-2026-52732",
-    "location": "see listing",
-    "description_excerpt": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadw",
-    "gender_sought": "all genders",
-    "age_range": "not specified",
-    "height_range": "not specified",
-    "height_range_inches": null,
-    "union": "Equity (AEA)",
-    "salary": "$919 weekly",
-    "audition_date": "December 10, 2026",
-    "audition_date_parsed": "2026-12-10",
-    "is_unpaid": false,
-    "first_seen": "2026-11-10",
-    "is_new": false,
-    "match_score": 12,
-    "match_tier": "Worth a Look",
-    "match_reasons": [
-      "musical theater listed",
-      "tap listed"
+      "ballroom listed"
     ]
   },
   {
@@ -1196,6 +1045,144 @@
   },
   {
     "source": "BroadwayWorld",
+    "title": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY",
+    "url": "https://www.broadwayworld.com/equity-audition/Confluence-Theater-of-Pittsburgh-2027-Season-Confluence-Theater-of-Pittsburgh-2026-52894",
+    "location": "see listing",
+    "description_excerpt": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$1213 weekly",
+    "audition_date": "December 11, 2026",
+    "audition_date_parsed": "2026-12-11",
+    "is_unpaid": false,
+    "first_seen": "2026-11-25",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "tap listed"
+    ]
+  },
+  {
+    "source": "BroadwayWorld",
+    "title": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY",
+    "url": "https://www.broadwayworld.com/equity-audition/Confluence-Theater-of-Pittsburgh-2027-Season-Confluence-Theater-of-Pittsburgh-2026-52893",
+    "location": "see listing",
+    "description_excerpt": "CONFLUENCE THEATER OF\u2026 \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$1213 weekly",
+    "audition_date": "December 11, 2026",
+    "audition_date_parsed": "2026-12-11",
+    "is_unpaid": false,
+    "first_seen": "2026-11-25",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "tap listed"
+    ]
+  },
+  {
+    "source": "BroadwayWorld",
+    "title": "RENT \u2014 Ensemble Singers | Raleigh, NC",
+    "url": "https://www.broadwayworld.com/equity-audition/RENT-Theatre-Raleigh-2026-52767",
+    "location": "see listing",
+    "description_excerpt": "RENT \u2014 Ensemble Singers | Raleigh, NC | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadway + NYC Bro",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$911 weekly",
+    "audition_date": "December 15, 2026",
+    "audition_date_parsed": "2026-12-15",
+    "is_unpaid": false,
+    "first_seen": "2026-11-14",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "tap listed"
+    ]
+  },
+  {
+    "source": "BroadwayWorld",
+    "title": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY",
+    "url": "https://www.broadwayworld.com/equity-audition/HEATHERS--Tour--Veronica-on-Tour-LLC-2026-52733",
+    "location": "see listing",
+    "description_excerpt": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadw",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$919 weekly",
+    "audition_date": "December 10, 2026",
+    "audition_date_parsed": "2026-12-10",
+    "is_unpaid": false,
+    "first_seen": "2026-11-10",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "tap listed"
+    ]
+  },
+  {
+    "source": "BroadwayWorld",
+    "title": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY",
+    "url": "https://www.broadwayworld.com/equity-audition/HEATHERS--Tour--Veronica-on-Tour-LLC-2026-52734",
+    "location": "see listing",
+    "description_excerpt": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadw",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$919 weekly",
+    "audition_date": "December 10, 2026",
+    "audition_date_parsed": "2026-12-10",
+    "is_unpaid": false,
+    "first_seen": "2026-11-10",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "tap listed"
+    ]
+  },
+  {
+    "source": "BroadwayWorld",
+    "title": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY",
+    "url": "https://www.broadwayworld.com/equity-audition/HEATHERS--Tour--Veronica-on-Tour-LLC-2026-52732",
+    "location": "see listing",
+    "description_excerpt": "HEATHERS (TOUR) \u2014 Ensemble Dancers | New York, NY | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Shop Merch Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE REGIONS Broadw",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$919 weekly",
+    "audition_date": "December 10, 2026",
+    "audition_date_parsed": "2026-12-10",
+    "is_unpaid": false,
+    "first_seen": "2026-11-10",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "tap listed"
+    ]
+  },
+  {
+    "source": "BroadwayWorld",
     "title": "LIFE ON MARS \u2014 Ensemble Dancers | New York, NY",
     "url": "https://www.broadwayworld.com/equity-audition/LIFE-ON-MARS-American-Repertory-Theater-Company-2026-52909",
     "location": "see listing",
@@ -1211,11 +1198,9 @@
     "is_unpaid": false,
     "first_seen": "2026-11-26",
     "is_new": false,
-    "match_score": 6,
+    "match_score": 0,
     "match_tier": "Long Shot",
-    "match_reasons": [
-      "musical theater listed"
-    ]
+    "match_reasons": []
   },
   {
     "source": "BroadwayWorld",
@@ -1234,11 +1219,9 @@
     "is_unpaid": false,
     "first_seen": "2026-11-26",
     "is_new": false,
-    "match_score": 6,
+    "match_score": 0,
     "match_tier": "Long Shot",
-    "match_reasons": [
-      "musical theater listed"
-    ]
+    "match_reasons": []
   },
   {
     "source": "BroadwayWorld",
@@ -1257,11 +1240,9 @@
     "is_unpaid": false,
     "first_seen": "2026-11-20",
     "is_new": false,
-    "match_score": 6,
+    "match_score": 0,
     "match_tier": "Long Shot",
-    "match_reasons": [
-      "musical theater listed"
-    ]
+    "match_reasons": []
   },
   {
     "source": "BroadwayWorld",
@@ -1280,11 +1261,9 @@
     "is_unpaid": false,
     "first_seen": "2026-11-20",
     "is_new": false,
-    "match_score": 6,
+    "match_score": 0,
     "match_tier": "Long Shot",
-    "match_reasons": [
-      "musical theater listed"
-    ]
+    "match_reasons": []
   },
   {
     "source": "BroadwayWorld",
@@ -1303,10 +1282,8 @@
     "is_unpaid": false,
     "first_seen": "2026-11-20",
     "is_new": false,
-    "match_score": 6,
+    "match_score": 0,
     "match_tier": "Long Shot",
-    "match_reasons": [
-      "musical theater listed"
-    ]
+    "match_reasons": []
   }
 ]
