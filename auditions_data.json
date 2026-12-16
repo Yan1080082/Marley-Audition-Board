@@ -563,5 +563,51 @@
     "match_reasons": [
       "local to home base"
     ]
+  },
+  {
+    "source": "BroadwayWorld",
+    "title": "SILVER LININGS PLAYBOOK \u2014 Ensemble Dancers | La Jolla, CA",
+    "url": "https://www.broadwayworld.com/equity-audition/SILVER-LININGS-PLAYBOOK-La-Jolla-Playhouse-2026-52953",
+    "location": "see listing",
+    "description_excerpt": "SILVER LININGS PLAYBOOK \u2014 Ensemble Dancers | La Jolla, CA | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Vote: BWW Regional Awards Next On Stage Sign-up My Shows News on your favorite shows, specials & more!",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$1320 weekly",
+    "audition_date": "December 18, 2026",
+    "audition_date_parsed": "2026-12-18",
+    "is_unpaid": false,
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "ballroom listed"
+    ]
+  },
+  {
+    "source": "BroadwayWorld",
+    "title": "HEARTBREAK HOTEL \u2014 Ensemble Dancers | Chicago, IL",
+    "url": "https://www.broadwayworld.com/equity-audition/HEARTBREAK-HOTEL-Fireside-Theatre-2026-52933",
+    "location": "see listing",
+    "description_excerpt": "HEARTBREAK HOTEL \u2014 Ensemble Dancers | Chicago, IL | BroadwayWorld Skip to main content \u00d7 Get Broadway alerts by text Breaking news to your phone. US mobile only. No password required. Mobile phone (US) required I agree to receive recurring automated SMS news alerts from BroadwayWorld at the number above. Up to 5 msgs/week. Msg & data rates may apply. Consent is not a condition of any purchase. Reply STOP to cancel, HELP for help. Terms | Privacy Sign up 6-digit code Verify Resend link Vote: BWW Regional Awards Next On Stage Sign-up My Shows News on your favorite shows, specials & more! EXPLORE",
+    "gender_sought": "all genders",
+    "age_range": "not specified",
+    "height_range": "not specified",
+    "height_range_inches": null,
+    "union": "Equity (AEA)",
+    "salary": "$830 weekly",
+    "audition_date": "December 29, 2026",
+    "audition_date_parsed": "2026-12-29",
+    "is_unpaid": false,
+    "first_seen": "2026-12-03",
+    "is_new": false,
+    "match_score": 6,
+    "match_tier": "Long Shot",
+    "match_reasons": [
+      "tap listed"
+    ]
   }
 ]
