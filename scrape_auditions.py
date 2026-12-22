@@ -46,7 +46,7 @@ YOUR_CRITERIA = {
     "skip_cruise_ships": True,
     "hide_past_auditions": True,
     "max_days_until_audition": 30,
-    "max_days_for_unknown_date_listings": 14,
+    "max_days_for_unknown_date_listings": 45,
 }
 
 # How many pages of the Performer category board to pull (~50 listings/page)
