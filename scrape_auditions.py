@@ -45,7 +45,7 @@ YOUR_CRITERIA = {
     "skip_unpaid": True,
     "skip_cruise_ships": True,
     "hide_past_auditions": True,
-    "max_days_until_audition": 14,
+    "max_days_until_audition": 30,
     "max_days_for_unknown_date_listings": 14,
 }
 
